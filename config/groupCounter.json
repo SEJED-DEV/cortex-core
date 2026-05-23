@@ -1,0 +1,17 @@
+{
+    "welcomeMessages": [
+        "{user} has joined the group! We now have {count} members!",
+        "Welcome {user} to our group! Member count: {count}",
+        "{user} just joined! That makes {count} of us now!"
+    ],
+    "goodbyeMessages": [
+        "{user} has left the group. We now have {count} members.",
+        "Goodbye {user}. Member count is now {count}.",
+        "{user} left the group. Current member count: {count}"
+    ],
+    "memberCountMessage": "Current group member count: {count}",
+    "groupInfo": {
+        "groupId": "36041562",
+        "updateInterval": 300000
+    }
+}
